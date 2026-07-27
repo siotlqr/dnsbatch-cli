@@ -1,0 +1,15 @@
+{
+  "name": "dnsbatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Evan Foster",
+  "license": "MIT",
+  "bin": {
+    "dnsbatch": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/resolver.ts && node --experimental-strip-types --check src/csv.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
